@@ -181,56 +181,6 @@ Currently exploring:
 * Open-source software
 * Git & GitHub workflows
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DhirajBro1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhirajBro1&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DhirajBro1&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DhirajBro1/DhirajBro1/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhirajBro1&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</p>
-
----
-
-## 🌐 My Portfolio
-
-<p align="center">
-
-<a href="https://dhirojpandit.com.np">
-  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-dhirojpandit.com.np-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</p>
-
-<p align="center">
-My portfolio contains more about me, my skills, experience, and projects.
-</p>
-
----
 
 ## 🤝 Connect With Me
 
